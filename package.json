@@ -1,0 +1,11 @@
+{
+  "name": "encore-hello-alt1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "bun run index.ts"
+  },
+  "dependencies": {
+    "@encore.dev/sdk": "2.0.6"
+  }
+}
