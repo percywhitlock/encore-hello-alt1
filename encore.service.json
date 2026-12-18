@@ -1,0 +1,16 @@
+{
+  "name": "hello",
+  "lang": "typescript",
+  "runtime": "bun",
+  "entry": "index.ts",
+  "dev": { "cmd": ["bun", "run", "start"] },
+  "api": {
+    "specs": [
+      { "type": "http", "prefix": "/hello", "name": "hello" }
+    ],
+    "expose": [
+      { "gateway": "api", "path": "/hello" },
+      { "gateway": "api", "path": "/hello/{*rest}" }
+    ]
+  }
+}
